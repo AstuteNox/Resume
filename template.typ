@@ -1,3 +1,4 @@
+#let date(content) = text(weight: "regular", size: 10pt)[#content]
 #let resume-header(
   name: "",
   location: none,
@@ -57,9 +58,10 @@ if right-sub != none{ align(right, emph(right-sub)) }
   set list(indent: 0.8em, body-indent: 0.4em)
   show link: set text(fill: rgb("#0B3B78"))
   show heading.where(level: 2): set block(above: 0.45em, below: 0.35em)
+  show heading.where(level: 2): set text(size: 13pt)
 
   show heading.where(level: 1): it => { 
-    set text(size: 11pt, weight: "bold")
+    set text(size: 12pt, weight: "bold")
     block(below: 0.5em, above: 1em)[
       #upper(it.body)
       #v(-0.65em)
