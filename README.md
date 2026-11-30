@@ -1,2 +1,2 @@
 # Resume
-My updated resume.
+My updated resume as of 11/30/2026. 
