@@ -16,7 +16,7 @@
 )
 
 = Education
-== Point Park University #h(1fr) #text(weight: "regular")[Estimated May 2028]
+== Point Park University #h(1fr) #date[Estimated May 2028]
 Computer Science, B.S.
 
 = Projects 
@@ -34,11 +34,11 @@ Computer Science, B.S.
 - Legal Case study analysis for Business Law and HRM
 
 = Certifications
-IT Specialist - Cybersecurity, Certiport #h(1fr) July 2024
+IT Specialist - Cybersecurity, Certiport #h(1fr) #date[July 2024]
 - Basic Network Security Concepts
 - Risk Management
 - Incident Handling
 
 = Community
-== Pittsburgh Downtown Partnership #text(weight: "regular")[_Event Operations Staff_] #h(1fr) #text(weight: "regular")[July 2026] 
+== Pittsburgh Downtown Partnership #text(weight: "regular")[_Event Operations Staff_] #h(1fr) #date[July 2026]
 - Assisted with a variety of needs for the Picklesburgh festival including ID/wristbanding at bar locations, water sales, and information booth attendance.
