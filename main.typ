@@ -23,7 +23,7 @@ Computer Science, B.S.
 = Projects 
 *Algorithmic Trading Backtest & Execution Logger* _SQL_
 - A small database meant to emulate the training and implementation of machine learning models for effective quant trading.
-- Explores the JSONB data format along with n_estimators in the XGBOOST model, stored procedures and functions.
+- Explores the JSONB data format along with n_estimators in the XGBoost model, stored procedures and functions.
 
 = Technical Skills
 *Programming Languages*: SQL
