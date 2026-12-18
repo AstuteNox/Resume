@@ -39,11 +39,10 @@ Computer Science, B.S.
 
 = Certifications
 IT Specialist - Cybersecurity, Certiport #h(1fr) #date[June 2024]
-- After a successful year in a computer science class taken during my senior year of high school, I was granted the opportunity to receive a certification in my field of choice through one of Certiport's many exams.
 - Certiport's cybersecurity exam gave me the knowledge to effectively utilize core network security concepts, along with a fundamental understanding of both risk management and incident handling.
 
 = Community
 == Pittsburgh Downtown Partnership #text(weight: "regular")[_Event Operations Staff_] #h(1fr) #date[July 2026]
-- For the duration of the festival, I was able to assist with a variety of needs ranging from ID/wristbanding at bar locations to water sales and information booth attendance.
+- Assisted with a variety of needs ranging from ID/wristbanding at bar locations to water sales and information booth attendance.
 - In 2026, the festival saw \~*200,000* people over 4 days with lines of *1,000*+ each day at bar locations alone.
 
