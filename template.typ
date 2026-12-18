@@ -6,7 +6,7 @@
   show heading.where(level: 2): set text(size: 12pt)
 
   show heading.where(level: 1): it => { 
-    set text(size: 12pt, weight: "bold")
+    set text(size: 12pt, weight: "regular")
     block(below: 0.5em, above: 1em)[
       #upper(it.body)
       #v(-0.65em)
@@ -14,28 +14,6 @@
     ]
   }
   body
-}
-
-#let resume-header(
-  name: "",
-  location: none,
-  email: none,
-  linkedin: none,
-  github: none,
-) = {
-  align(center)[
-    #text(size: 18pt, weight: "bold")[#name]
-    v(-0.4em)
-    #let items = (
-      location,
-      if email != none { link( "mailto:" + email)[#email] },
-      if linkedin != none { link("https://linkedin.com/in/" + linkedin)[#linkedin] },
-      if github != none { link( "https://github.com" + github)[#github] },
-    ).filter(x => x != none)
-    #set text(size: 9.5pt)
-    #items.join(" / ")
-  ]
-  v(0.4em)
 }
 
 #show heading.where(level: 1): it => {
